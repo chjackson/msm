@@ -2,6 +2,8 @@
 
 ## Version 1.9 (2026-10-27)
 
+CRAN release: 2026-10-29
+
 - `simmulti.msm` and `sim.msm` are now faster as they have been
   rewritten in C. `simmulti.msm` will be noticeably faster for large
   datasets. Note that the values simulated by these functions for a

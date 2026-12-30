@@ -48,7 +48,7 @@ psor.msm <- msm(state ~ months, subject=ptnum, data=psor,
 #> iter   3 value 1122.654955
 #> iter   4 value 1121.606113
 #> iter   5 value 1120.763406
-#> iter   6 value 1119.769933
+#> iter   6 value 1119.769934
 #> iter   7 value 1116.747874
 #> iter   8 value 1116.596341
 #> iter   9 value 1114.972649
@@ -72,7 +72,7 @@ qmatrix.msm(psor.msm)
 #> State 4 0                          0                         
 sojourn.msm(psor.msm)
 #>         estimates        SE        L         U
-#> State 1 10.423726 1.2597647 8.225278 13.209774
+#> State 1 10.423726 1.2597648 8.225278 13.209774
 #> State 2  6.086188 0.7266465 4.816351  7.690820
 #> State 3  3.931081 0.5796047 2.944486  5.248249
 hazard.msm(psor.msm)
@@ -80,7 +80,7 @@ hazard.msm(psor.msm)
 #>                          HR         L        U
 #> State 1 - State 2 0.5651902 0.3853452 0.828971
 #> State 2 - State 3 0.5651902 0.3853452 0.828971
-#> State 3 - State 4 1.6407654 0.8153998 3.301584
+#> State 3 - State 4 1.6407654 0.8153997 3.301585
 #> 
 #> $hieffusn
 #>                         HR        L        U
