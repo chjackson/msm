@@ -5,7 +5,7 @@
 #include "expm.h"
 
 /* .C calls */
-extern void MatrixExpR(void *, void *, void *, void *, void *, void *, void *, void *, void *);
+extern void MatrixExpR(double *mat, int *n, double *expmat, double *t, int *method, int *iso, int *perm, int *qperm, int *degen);
 
 /* .Call calls */
 extern SEXP msmCEntry(SEXP, SEXP, SEXP, SEXP, SEXP, SEXP, SEXP, SEXP);
