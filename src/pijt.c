@@ -275,14 +275,19 @@ MatrixExpPade(double *ExpAt, double *A, int n, double t)
 }
 
 /* Tests if a vector has any non-unique entries */
+/* Very close entries count as unique, since eigendecomposition-based derivatives
+   less robust than Pade in these cases */
+/* Close judged relative to scale of vector, or 1 if scale is small */ 
 
 int repeated_entries(vector vec, int n)
 {
     int i, j;
+    double reltol = 1e-05;
     for (i=1; i<n; ++i)
 	for (j=0; j<i; ++j)
 	    if (vec[j] == vec[i])
-		return 1;
+		if (fabs(vec[j] - vec[i]) <= reltol * fmax(1.0, fmax(fabs(vec[i]), fabs(vec[j]))))
+		    return 1;
     return 0;
 }
 
